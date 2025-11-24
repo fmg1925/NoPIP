@@ -1,0 +1,11 @@
+/**
+ * @name NoPIP
+ * @author fmg1925
+ * @version 1.0.0
+ * @description No Picture in Picture.
+ * @source https://github.com/fmg1925/NoPIP
+*/
+
+[class*="pictureInPictureVideo"] {
+    display: none;
+}
